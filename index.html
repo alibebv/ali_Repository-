@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Assets | Developer Portfolio</title>
+    <style>
+        :root {
+            --dark-bg: #0b0e14;
+            --card-bg: #161b22;
+            --gold: #d4af37;
+            --blue-glow: #00d2ff;
+            --text-gray: #8b949e;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(180deg, #161b22 0%, transparent 100%);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            color: var(--blue-glow);
+            font-size: 1.1rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            border-right: 4px solid var(--gold);
+            padding-right: 15px;
+            margin-bottom: 30px;
+            color: var(--gold);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid #30363d;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--blue-glow);
+            box-shadow: 0 0 15px rgba(0, 210, 255, 0.1);
+        }
+
+        /* تنسيق ربع الكود */
+        .code-snippet {
+            background-color: #010409;
+            color: #d1d5da;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Consolas', monospace;
+            font-size: 0.9rem;
+            margin-top: 15px;
+            direction: ltr;
+            text-align: left;
+            border-left: 3px solid var(--gold);
+            overflow: hidden;
+        }
+
+        .made-by {
+            text-align: center;
+            margin-top: 60px;
+            padding: 20px;
+            border-top: 1px solid #30363d;
+            font-weight: bold;
+            color: var(--gold);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: var(--gold);
+            color: black;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Ali Assets</div>
+    <div class="tagline">مطور C# وناشر أدوات Unity الاحترافية</div>
+</header>
+
+<div class="container">
+    
+    <h2 class="section-title">برمجة السكربتات (Scripts)</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Simple Interaction System</h3>
+            <p>نظام تفاعل متكامل لللاعب مع الأجسام داخل اللعبة، يدعم الأبواب، الأزرار، والتقاط الأدوات.</p>
+            <div class="code-snippet">
+                <span style="color: #ff7b72;">// Created by Ali Assets</span><br>
+                <span style="color: #ff7b72;">using</span> UnityEngine;<br><br>
+                <span style="color: #ff7b72;">public class</span> <span style="color: #d2a8ff;">Interactable</span> : MonoBehavior {<br>
+                &nbsp;&nbsp;<span style="color: #ff7b72;">public void</span> <span style="color: #d2a8ff;">OnInteract</span>() {<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;Debug.Log(<span style="color: #a5d6ff;">"تم التفاعل بنجاح!"</span>);<br>
+                &nbsp;&nbsp;}<br>
+                }
+            </div>
+            <p style="font-size: 0.8rem; color: var(--text-gray);">* هذا ربع الكود الأساسي للمنطق البرمجي.</p>
+            <a href="#" class="btn">عرض على Asset Store</a>
+        </div>
+
+        <div class="card">
+            <h3>Dynamic Camera Follow</h3>
+            <p>سكربت مخصص لحركة الكاميرا بسلاسة خلف اللاعب مع خاصية تجنب العوائق.</p>
+            <div class="code-snippet">
+                <span style="color: #ff7b72;">// Created by Ali Assets</span><br>
+                <span style="color: #ff7b72;">public float</span> smoothSpeed = <span style="color: #79c0ff;">0.125f</span>;<br>
+                <span style="color: #ff7b72;">void</span> <span style="color: #d2a8ff;">LateUpdate</span>() {<br>
+                &nbsp;&nbsp;transform.position = Vector3.Lerp(...);<br>
+                }
+            </div>
+            <a href="#" class="btn">قريباً</a>
+        </div>
+    </div>
+
+    <div class="made-by">
+        صنع بكل فخر بواسطة Ali Assets - 2026
+    </div>
+</div>
+
+</body>
+</html>
